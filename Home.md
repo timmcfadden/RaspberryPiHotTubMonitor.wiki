@@ -87,7 +87,7 @@ Used to connect certain probes/adapters if needed.
 **Adapter Link:**  
 [SMA to BNC Adapters on Amazon](https://amzn.to/4hvOtUT)
 
-<img src="https://tse4.mm.bing.net/th?id=OIP.MpHaKQ-HUcnANJ2y0vSZZAHaHa&pid=Api" alt="SMA to BNC Adapter" width="25%"/>
+<img src="https://m.media-amazon.com/images/I/716YEp9oDxL._AC_SL1500_.jpg" alt="SMA to BNC Adapter" width="25%"/>
 
 ---
 

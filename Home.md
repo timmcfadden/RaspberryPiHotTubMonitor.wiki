@@ -11,6 +11,7 @@ PH Sensor
 
 Ph Circuit
 https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/
+
 <img src="https://atlas-scientific.com/files/EZO-pH-Circuit-01-1.jpg" alt="Raspberry Pi" width="25%">
 
 

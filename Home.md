@@ -1,11 +1,11 @@
 Raspberry Pi 3, 4 or 5 If you already have one use it.
 https://www.adafruit.com/product/5813
-<img src="https://cdn-shop.adafruit.com/970x728/5813-01.jpg" alt="Raspberry Pi" width="50%">
+<img src="https://cdn-shop.adafruit.com/970x728/5813-01.jpg" alt="Raspberry Pi" width="25%">
 
 
 Carrier Board that connects to Raspberry Pi
 https://atlas-scientific.com/electrical-isolation/i3-interlink/
-![](https://atlas-scientific.com/files/i3-interlink-01.jpg)
+<img src="https://atlas-scientific.com/files/i3-interlink-01.jpg" alt="Raspberry Pi" width="25%">
 
 PH Sensor
 

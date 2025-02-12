@@ -1,0 +1,26 @@
+Raspberry Pi 3, 4 or 5 If you already have one use it.
+https://www.adafruit.com/product/5813
+
+Carrier Board that connects to Raspberry Pi
+https://atlas-scientific.com/electrical-isolation/i3-interlink/
+
+PH Sensor
+
+Ph Circuit
+https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/
+
+Ph Sensor – I prefer these cheaper sensors as they seem to last longer from Amazon but they require a cable adapter.
+https://amzn.to/4hUZUFb
+
+ORP – Clorine/Bromine Sensor
+
+Orp Circuit
+https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/
+
+Orp Sensor
+https://amzn.to/4gDIRXj
+
+Temperature – Circuit and Sensor
+https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/
+SMA to BNC Adapters
+https://amzn.to/4hvOtUT

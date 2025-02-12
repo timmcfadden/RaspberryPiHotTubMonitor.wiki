@@ -7,7 +7,7 @@ Carrier Board that connects to Raspberry Pi
 https://atlas-scientific.com/electrical-isolation/i3-interlink/
 <img src="https://atlas-scientific.com/files/i3-interlink-01.jpg" alt="Raspberry Pi" width="25%">
 
-## PH Sensor
+### PH Monitoring
 
 Ph Circuit
 https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/

@@ -1,5 +1,6 @@
 Raspberry Pi 3, 4 or 5 If you already have one use it.
 https://www.adafruit.com/product/5813
+![](https://cdn-shop.adafruit.com/970x728/5813-01.jpg)
 
 Carrier Board that connects to Raspberry Pi
 https://atlas-scientific.com/electrical-isolation/i3-interlink/
@@ -22,5 +23,6 @@ https://amzn.to/4gDIRXj
 
 Temperature – Circuit and Sensor
 https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/
+
 SMA to BNC Adapters
 https://amzn.to/4hvOtUT

@@ -65,8 +65,7 @@ A typical chlorine/bromine sensor probe from Amazon.
 
 **ORP Sensor Link:**  
 [Amazon ORP Probe](https://amzn.to/4gDIRXj)
-
-<!-- If available, insert the direct image URL from Amazon -->
+<img src="https://m.media-amazon.com/images/I/619PQpJXESL._SL1500_.jpg" alt="EZO-ORP Circuit" width="25%"/>
 
 ---
 
@@ -77,7 +76,7 @@ Atlas Scientific micro PT-1000 temperature kit, which includes the necessary cir
 **Temperature Kit Link:**  
 [Micro PT-1000 Temperature Kit from Atlas Scientific](https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/)
 
-<img src="https://atlas-scientific.com/files/micro-pt-1000-temperature-kit-01.jpg" alt="Micro PT-1000 Temperature Kit" width="25%"/>
+<img src="https://atlas-scientific.com/files/Micro-RTD-Temp-Kit-01.jpg" alt="Micro PT-1000 Temperature Kit" width="25%"/>
 
 ---
 

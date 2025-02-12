@@ -57,7 +57,7 @@ Use the Atlas Scientific EZO-ORP circuit to read oxidation-reduction potential (
 **ORP Circuit Link:**  
 [EZO-ORP Circuit from Atlas Scientific](https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/)
 
-<img src="https://atlas-scientific.com/files/EZO-ORP-Circuit-01.jpg" alt="EZO-ORP Circuit" width="25%"/>
+<img src="https://atlas-scientific.com/files/EZO-ORP-Circuit-01-1.jpg" alt="EZO-ORP Circuit" width="25%"/>
 
 ### 4.2 ORP Sensor
 

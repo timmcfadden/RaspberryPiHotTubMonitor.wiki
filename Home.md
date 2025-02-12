@@ -11,7 +11,7 @@ If you already have a Raspberry Pi, you can use it. Otherwise, here's a link to 
 **Product Link:**  
 [Raspberry Pi 3 - Model B+ - 1.4GHz Cortex-A53 with 1GB RAM](https://www.adafruit.com/product/5813)
 
-![Raspberry Pi](https://cdn-shop.adafruit.com/970x728/5813-01.jpg)
+<img src="https://cdn-shop.adafruit.com/970x728/5813-01.jpg" alt="Raspberry Pi" width="25%"/>
 
 ---
 
@@ -22,7 +22,7 @@ This carrier board connects to the Raspberry Pi and provides an easy interface f
 **Carrier Board Link:**  
 [I³ Interlink - Electrical Isolation from Atlas Scientific](https://atlas-scientific.com/electrical-isolation/i3-interlink/)
 
-![I³ Interlink Carrier Board](https://atlas-scientific.com/files/i3-interlink-01.jpg)
+<img src="https://atlas-scientific.com/files/i3-interlink-01.jpg" alt="I³ Interlink Carrier Board" width="25%"/>
 
 ---
 
@@ -35,7 +35,7 @@ Use the Atlas Scientific EZO-pH circuit to interface your pH sensor with the Ras
 **pH Circuit Link:**  
 [EZO-pH Circuit from Atlas Scientific](https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/)
 
-![EZO-pH Circuit](https://atlas-scientific.com/files/EZO-pH-Circuit-01-1.jpg)
+<img src="https://atlas-scientific.com/files/EZO-pH-Circuit-01-1.jpg" alt="EZO-pH Circuit" width="25%"/>
 
 ### 3.2 pH Sensor
 
@@ -57,7 +57,7 @@ Use the Atlas Scientific EZO-ORP circuit to read oxidation-reduction potential (
 **ORP Circuit Link:**  
 [EZO-ORP Circuit from Atlas Scientific](https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/)
 
-![EZO-ORP Circuit](https://atlas-scientific.com/files/EZO-ORP-Circuit-01.jpg)
+<img src="https://atlas-scientific.com/files/EZO-ORP-Circuit-01.jpg" alt="EZO-ORP Circuit" width="25%"/>
 
 ### 4.2 ORP Sensor
 
@@ -77,7 +77,7 @@ Atlas Scientific micro PT-1000 temperature kit, which includes the necessary cir
 **Temperature Kit Link:**  
 [Micro PT-1000 Temperature Kit from Atlas Scientific](https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/)
 
-![Micro PT-1000 Temperature Kit](https://atlas-scientific.com/files/micro-pt-1000-temperature-kit-01.jpg)
+<img src="https://atlas-scientific.com/files/micro-pt-1000-temperature-kit-01.jpg" alt="Micro PT-1000 Temperature Kit" width="25%"/>
 
 ---
 
@@ -88,7 +88,7 @@ Used to connect certain probes/adapters if needed.
 **Adapter Link:**  
 [SMA to BNC Adapters on Amazon](https://amzn.to/4hvOtUT)
 
-![SMA to BNC Adapter](https://tse4.mm.bing.net/th?id=OIP.MpHaKQ-HUcnANJ2y0vSZZAHaHa&pid=Api)
+<img src="https://tse4.mm.bing.net/th?id=OIP.MpHaKQ-HUcnANJ2y0vSZZAHaHa&pid=Api" alt="SMA to BNC Adapter" width="25%"/>
 
 ---
 

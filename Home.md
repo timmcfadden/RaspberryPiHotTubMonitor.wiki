@@ -18,6 +18,8 @@ https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/
 Ph Sensor – I prefer these cheaper sensors as they seem to last longer from Amazon but they require a cable adapter.
 https://amzn.to/4hUZUFb
 
+### ORP Monitoring
+
 ORP – Clorine/Bromine Sensor
 
 Orp Circuit
@@ -25,6 +27,8 @@ https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/
 
 Orp Sensor
 https://amzn.to/4gDIRXj
+
+### Temperature Monitoring
 
 Temperature – Circuit and Sensor
 https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/

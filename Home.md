@@ -39,7 +39,7 @@ Use the Atlas Scientific EZO-pH circuit to interface your pH sensor with the Ras
 
 ### 3.2 pH Sensor
 
-A cost-effective alternative pH sensor from Amazon (requires a cable adapter).
+A cost-effective alternative pH sensor from Amazon (requires a cable adapters #6).
 
 **pH Sensor Link:**  
 [Amazon pH Probe](https://amzn.to/4hUZUFb)
@@ -61,7 +61,7 @@ Use the Atlas Scientific EZO-ORP circuit to read oxidation-reduction potential (
 
 ### 4.2 ORP Sensor
 
-A typical chlorine/bromine sensor probe from Amazon.
+A cost-effective chlorine/bromine (ORP) sensor from Amazon (requires a cable adapters #6).
 
 **ORP Sensor Link:**  
 [Amazon ORP Probe](https://amzn.to/4gDIRXj)
@@ -80,7 +80,7 @@ Atlas Scientific micro PT-1000 temperature kit, which includes the necessary cir
 
 ---
 
-## 6. SMA to BNC Adapters
+## 6. SMA to BNC Cable Adapters
 
 Used to connect certain probes/adapters if needed.
 

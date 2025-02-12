@@ -44,7 +44,7 @@ A cost-effective alternative pH sensor from Amazon (requires a cable adapter).
 **pH Sensor Link:**  
 [Amazon pH Probe](https://amzn.to/4hUZUFb)
 
-<!-- If available, insert the direct image URL from Amazon -->
+<img src="https://m.media-amazon.com/images/I/618Ge8sWBbL._SL1500_.jpg" alt="Amazon pH Probe" width="25%"/>
 
 ---
 

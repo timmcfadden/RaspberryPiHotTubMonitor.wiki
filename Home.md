@@ -39,7 +39,7 @@ Use the Atlas Scientific EZO-pH circuit to interface your pH sensor with the Ras
 
 ### 3.2 pH Sensor
 
-A cost-effective alternative pH sensor from Amazon (requires a cable adapters #6).
+A cost-effective pH sensor from Amazon (requires a cable adapters #6).
 
 **pH Sensor Link:**  
 [Amazon pH Probe](https://amzn.to/4hUZUFb)
@@ -65,6 +65,7 @@ A cost-effective chlorine/bromine (ORP) sensor from Amazon (requires a cable ada
 
 **ORP Sensor Link:**  
 [Amazon ORP Probe](https://amzn.to/4gDIRXj)
+
 <img src="https://m.media-amazon.com/images/I/619PQpJXESL._SL1500_.jpg" alt="EZO-ORP Circuit" width="25%"/>
 
 ---

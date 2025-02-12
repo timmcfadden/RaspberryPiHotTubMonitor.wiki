@@ -6,7 +6,7 @@ This guide provides information on the components needed for a DIY pH, ORP, and 
 
 ## 1. Raspberry Pi 3, 4, or 5
 
-If you already have a Raspberry Pi, you can use it. Otherwise, here's a link to the Raspberry Pi 3 Model B+:
+If you already have a Raspberry Pi, you can use it. Otherwise, here's a link to the Raspberry Pi 5:
 
 **Product Link:**  
 [Raspberry Pi 5 - 8 GB RAM](https://www.adafruit.com/product/5813)

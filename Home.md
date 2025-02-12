@@ -1,4 +1,4 @@
-# Pool Monitoring Setup with Raspberry Pi
+# Hot Tub Monitoring Setup with Raspberry Pi
 
 This guide provides information on the components needed for a DIY pH, ORP, and temperature monitoring system using a Raspberry Pi (3, 4, or 5).
 

@@ -1,37 +1,110 @@
-Raspberry Pi 3, 4 or 5 If you already have one use it.
-https://www.adafruit.com/product/5813
-<img src="https://cdn-shop.adafruit.com/970x728/5813-01.jpg" alt="Raspberry Pi" width="25%">
+# Pool Monitoring Setup with Raspberry Pi
 
+This guide provides information on the components needed for a DIY pH, ORP, and temperature monitoring system using a Raspberry Pi (3, 4, or 5).
 
-**Carrier Board** that connects to Raspberry Pi
-https://atlas-scientific.com/electrical-isolation/i3-interlink/
-<img src="https://atlas-scientific.com/files/i3-interlink-01.jpg" alt="Raspberry Pi" width="25%">
+---
 
-### PH Monitoring
+## 1. Raspberry Pi 3, 4, or 5
 
-Ph Circuit
-https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/
+If you already have a Raspberry Pi, you can use it. Otherwise, here's a link to the Raspberry Pi 3 Model B+:
 
-<img src="https://atlas-scientific.com/files/EZO-pH-Circuit-01-1.jpg" alt="Raspberry Pi" width="25%">
+**Product Link:**  
+[Raspberry Pi 3 - Model B+ - 1.4GHz Cortex-A53 with 1GB RAM](https://www.adafruit.com/product/5813)
 
+![Raspberry Pi](https://cdn-shop.adafruit.com/970x728/5813-01.jpg)
 
-Ph Sensor – I prefer these cheaper sensors as they seem to last longer from Amazon but they require a cable adapter.
-https://amzn.to/4hUZUFb
+---
 
-### ORP Monitoring
+## 2. Carrier Board (I³ Interlink)
 
-ORP – Clorine/Bromine Sensor
+This carrier board connects to the Raspberry Pi and provides an easy interface for the Atlas Scientific sensors.
 
-Orp Circuit
-https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/
+**Carrier Board Link:**  
+[I³ Interlink - Electrical Isolation from Atlas Scientific](https://atlas-scientific.com/electrical-isolation/i3-interlink/)
 
-Orp Sensor
-https://amzn.to/4gDIRXj
+![I³ Interlink Carrier Board](https://atlas-scientific.com/files/i3-interlink-01.jpg)
 
-### Temperature Monitoring
+---
 
-Temperature – Circuit and Sensor
-https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/
+## 3. pH Monitoring
 
-SMA to BNC Adapters
-https://amzn.to/4hvOtUT
+### 3.1 pH Circuit
+
+Use the Atlas Scientific EZO-pH circuit to interface your pH sensor with the Raspberry Pi through the carrier board.
+
+**pH Circuit Link:**  
+[EZO-pH Circuit from Atlas Scientific](https://atlas-scientific.com/embedded-solutions/ezo-ph-circuit/)
+
+![EZO-pH Circuit](https://atlas-scientific.com/files/EZO-pH-Circuit-01-1.jpg)
+
+### 3.2 pH Sensor
+
+A cost-effective alternative pH sensor from Amazon (requires a cable adapter).
+
+**pH Sensor Link:**  
+[Amazon pH Probe](https://amzn.to/4hUZUFb)
+
+<!-- If available, insert the direct image URL from Amazon -->
+
+---
+
+## 4. ORP Monitoring
+
+### 4.1 ORP Circuit
+
+Use the Atlas Scientific EZO-ORP circuit to read oxidation-reduction potential (chlorine/bromine levels).
+
+**ORP Circuit Link:**  
+[EZO-ORP Circuit from Atlas Scientific](https://atlas-scientific.com/embedded-solutions/ezo-orp-circuit/)
+
+![EZO-ORP Circuit](https://atlas-scientific.com/files/EZO-ORP-Circuit-01.jpg)
+
+### 4.2 ORP Sensor
+
+A typical chlorine/bromine sensor probe from Amazon.
+
+**ORP Sensor Link:**  
+[Amazon ORP Probe](https://amzn.to/4gDIRXj)
+
+<!-- If available, insert the direct image URL from Amazon -->
+
+---
+
+## 5. Temperature Monitoring
+
+Atlas Scientific micro PT-1000 temperature kit, which includes the necessary circuit and sensor.
+
+**Temperature Kit Link:**  
+[Micro PT-1000 Temperature Kit from Atlas Scientific](https://atlas-scientific.com/kits/mirco-pt-1000-temperature-kit/)
+
+![Micro PT-1000 Temperature Kit](https://atlas-scientific.com/files/micro-pt-1000-temperature-kit-01.jpg)
+
+---
+
+## 6. SMA to BNC Adapters
+
+Used to connect certain probes/adapters if needed.
+
+**Adapter Link:**  
+[SMA to BNC Adapters on Amazon](https://amzn.to/4hvOtUT)
+
+![SMA to BNC Adapter](https://tse4.mm.bing.net/th?id=OIP.MpHaKQ-HUcnANJ2y0vSZZAHaHa&pid=Api)
+
+---
+
+## Notes & Tips
+
+- **Power Supply & Enclosure:** Ensure your Raspberry Pi and circuits are safely enclosed and powered.
+- **Cable Management:** Keep sensor cables away from high-current wires to avoid interference.
+- **Calibration:** pH and ORP probes need regular calibration. Follow the manufacturer’s instructions.
+- **Temperature Compensation:** pH and ORP readings can be temperature-dependent, so ensure the temperature sensor is working and accounted for in the software.
+
+---
+
+## Contributing
+
+If you have improvements, wiring diagrams, code snippets, or other useful contributions, feel free to submit a pull request!
+
+---
+
+### End of Wiki

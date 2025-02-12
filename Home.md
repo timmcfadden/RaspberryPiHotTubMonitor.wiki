@@ -1,6 +1,7 @@
 Raspberry Pi 3, 4 or 5 If you already have one use it.
 https://www.adafruit.com/product/5813
-![](https://cdn-shop.adafruit.com/970x728/5813-01.jpg){ width="50%" }
+<img src="https://cdn-shop.adafruit.com/970x728/5813-01.jpg" alt="Raspberry Pi" width="50%">
+
 
 Carrier Board that connects to Raspberry Pi
 https://atlas-scientific.com/electrical-isolation/i3-interlink/
